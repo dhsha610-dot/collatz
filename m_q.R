@@ -1,6 +1,6 @@
 # given m to get q, r, s, Fm
 
-source("C:/Users/Owner/OneDrive/3n+1/Collatz_environment.R")
+source("C:/myRproj/Collatz/Collatz_environment.R")
 
 
 
@@ -26,6 +26,7 @@ Fm_list <- c(77,77+3^9,3^9*2+77,3^9*3+77)  #3^9*y+77
 m_list <- c(7,7+2^7,2^7*2+7,2^7*3+7,2^7*4+7,2^7*5+7)  #2^7*y+7
 Fm_list <- c(5,5+3^4,3^4*2+5,3^4*3+5,3^4*4+5,3^4*5+5)  #3^4*y+5
 
+m_list <- (  4 * (1:14) + 3 )
 
 # from q_m.R
 # m_list <- list(m)
